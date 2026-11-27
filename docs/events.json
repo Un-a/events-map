@@ -1,253 +1,85 @@
 {
   "dates": {
-    "saturday": "21 ноября",
-    "sunday": "22 ноября"
+    "saturday": "28 ноября",
+    "sunday": "29 ноября"
   },
   "events": [
     {
-      "name": "Книжный субботник «Белая ворона",
+      "name": "Детективный день в «Тинкер Лабс",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2882",
-      "coords": []
+      "url": "https://t.me/mamakudaidem/2968",
+      "coords": [
+        {
+          "address": "Tinker Labs, Nikolaja Gogolja 38D, Beograd",
+          "lat": 44.7765644,
+          "lng": 20.412566
+        }
+      ]
     },
     {
-      "name": "Кружок «Маленький биолог» в аквариуме",
+      "name": "Пробный урок шахмат в Bright Kids - бесплатно",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2786",
+      "url": "https://t.me/mamakudaidem/2979",
       "coords": [
         {
-          "address": "Javni akvarijum i tropikarijum, Beograd",
-          "lat": 44.784244,
-          "lng": 20.4503788
+          "address": "Bulevar Mihaila Pupina 135, Novi Beograd",
+          "lat": 44.819888,
+          "lng": 20.4205179
         }
       ]
     },
     {
-      "name": "Спектакль «Песнь китов» (4",
+      "name": "Мультлаборатория в Hobbit House",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2890",
+      "url": "https://t.me/mamakudaidem/2984",
       "coords": [
         {
-          "address": "Svetogorska 46, Stari Grad, Beograd",
-          "lat": 44.8127022,
-          "lng": 20.46969
+          "address": "Hobbit House, Beograd",
+          "lat": 44.8138,
+          "lng": 20.4764
         }
       ]
     },
     {
-      "name": "Театр «Пинокио",
+      "name": "Маленькие дизайнеры в «Авив Парке",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2953",
+      "url": "https://t.me/mamakudaidem/3005",
       "coords": [
         {
-          "address": "Pozorište Pinokio, Beograd",
-          "lat": 44.8301274,
-          "lng": 20.411863
+          "address": "Aviv Park Zvezdara, Beograd",
+          "lat": 44.7860942,
+          "lng": 20.5144943
         }
       ]
     },
     {
-      "name": "Мастерская Пиноккио в Be Smart (4–9 лет",
+      "name": "Истории Астрид Линдгрен в «Лав и Жабац",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2940",
+      "url": "https://t.me/mamakudaidem/2952",
       "coords": [
         {
-          "address": "Be Smart, Beograd",
-          "lat": 44.79437,
-          "lng": 20.4766
-        }
-      ]
-    },
-    {
-      "name": "Вечёрка «Кузьминки",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2756",
-      "coords": [
-        {
-          "address": "Skaya dance studio, Resavska 78, Beograd",
-          "lat": 44.8015043,
-          "lng": 20.4573273
-        }
-      ]
-    },
-    {
-      "name": "Чаепитие в Бюллербю» (4",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2868",
-      "coords": []
-    },
-    {
-      "name": "МК «Вместе с мамой",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2820",
-      "coords": []
-    },
-    {
-      "name": "Праздник фонариков в «Продлёнке» (4–7 лет",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2886",
-      "coords": []
-    },
-    {
-      "name": "Театр «Пинокио",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2953",
-      "coords": [
-        {
-          "address": "Pozorište Pinokio, Beograd",
-          "lat": 44.8301274,
-          "lng": 20.411863
-        }
-      ]
-    },
-    {
-      "name": "Спектакль «Красавица и Чудовище» - бесплатный",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2926",
-      "coords": [
-        {
-          "address": "Centar za kulturu Vlada Divljan, Mitropolita Petra 8, Beograd",
-          "lat": 44.8165774,
-          "lng": 20.4857125
-        }
-      ]
-    },
-    {
-      "name": "День открытых дверей «Энтер Земун» - бесплатно",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2874",
-      "coords": [
-        {
-          "address": "Jovana Subotića 7, Zemun, Beograd",
-          "lat": 44.8419498,
-          "lng": 20.4154319
-        }
-      ]
-    },
-    {
-      "name": "Праздник фонариков в Čemodan Theatre (3–6 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2796",
-      "coords": [
-        {
-          "address": "Bulevar Crvene Armije 9b, Beograd",
-          "lat": 44.8067393,
-          "lng": 20.4066943
-        }
-      ]
-    },
-    {
-      "name": "Магическое шоу в аквариуме",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2925",
-      "coords": [
-        {
-          "address": "Akvarijum i tropikarijum, Milenka Vesnića 3, Beograd",
-          "lat": 44.7839851,
-          "lng": 20.4501801
-        }
-      ]
-    },
-    {
-      "name": "Джаз-концерт для детей (3–8 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2920",
-      "coords": [
-        {
-          "address": "Ludwig Land, Svetogorska 46, Beograd",
-          "lat": 44.8127022,
-          "lng": 20.46969
-        }
-      ]
-    },
-    {
-      "name": "Щелкунчик: от сказки до балета» (5–12 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2856",
-      "coords": [
-        {
-          "address": "Cara Uroša 12, Beograd",
-          "lat": 44.8212457,
-          "lng": 20.4558344
-        }
-      ]
-    },
-    {
-      "name": "Спектакль «Каменный цветок» (5",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2958",
-      "coords": [
-        {
-          "address": "Aberdareva 1, Beograd",
-          "lat": 44.8110141,
-          "lng": 20.4696
-        }
-      ]
-    },
-    {
-      "name": "Керамические ёлочные игрушки",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2880",
-      "coords": [
-        {
-          "address": "Lav i Žabac, Beograd",
+          "address": "Lav i žabac, Beograd",
           "lat": 44.8211976,
           "lng": 20.4557408
         }
       ]
     },
     {
-      "name": "Пиратская DnD-игра (8–12 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2902",
+      "name": "День открытых дверей «Музичка Бајка» - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3032",
       "coords": [
         {
-          "address": "Hobbit Haus, Draže Pavlovića 21, Beograd",
-          "lat": 44.8138266,
-          "lng": 20.4765299
+          "address": "Muzička Bajka, Dragice Končar 45a, Voždovac, Beograd",
+          "lat": 44.7683427,
+          "lng": 20.4997783
         }
       ]
     },
     {
-      "name": "DIY в Hobbit House",
+      "name": "Фотобранч «Мама в кадре» в «Энтер",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2924",
-      "coords": [
-        {
-          "address": "Hobbit House, Draže Pavlovića 21, Beograd",
-          "lat": 44.8138266,
-          "lng": 20.4765299
-        }
-      ]
-    },
-    {
-      "name": "LEGO Family Battle (6",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2768",
-      "coords": [
-        {
-          "address": "Nashe mesto, Vračar, Beograd",
-          "lat": 44.7979128,
-          "lng": 20.4721945
-        }
-      ]
-    },
-    {
-      "name": "Кулинарная мастерская в Sportina (2–10 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2960",
-      "coords": [
-        {
-          "address": "Sportina, Beograd",
-          "lat": 44.7119325,
-          "lng": 20.5581308
-        }
-      ]
-    },
-    {
-      "name": "Art & Wine для мам в «Энтер",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2842",
+      "url": "https://t.me/mamakudaidem/2832",
       "coords": [
         {
           "address": "Porodični prostor Enter, Resavska 34, Beograd",
@@ -257,33 +89,57 @@
       ]
     },
     {
-      "name": "Спектакль «Однажды» (5",
+      "name": "Спектакль «Сказка о принце и звёздной принцессе» - бесплатный",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2913",
+      "url": "https://t.me/mamakudaidem/2989",
       "coords": [
         {
-          "address": "Ludwig Land, Svetogorska 46, Beograd",
-          "lat": 44.8127022,
-          "lng": 20.46969
+          "address": "Centar za kulturu Vlada Divljan, Mitropolita Petra 8, Beograd",
+          "lat": 44.8166136,
+          "lng": 20.4855028
         }
       ]
     },
     {
-      "name": "32 Хармстября",
+      "name": "МК «Рыцари и викинги» в Hobbit House (10",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2881",
+      "url": "https://t.me/mamakudaidem/2984",
       "coords": [
         {
-          "address": "Knjižara Lav i Žabac, Beograd",
-          "lat": 44.8211976,
-          "lng": 20.4557408
+          "address": "Hobbit House, Beograd",
+          "lat": 44.8138,
+          "lng": 20.4764
+        }
+      ]
+    },
+    {
+      "name": "DIY в Hobbit House",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/2984",
+      "coords": [
+        {
+          "address": "Hobbit House, Beograd",
+          "lat": 44.8138,
+          "lng": 20.4764
+        }
+      ]
+    },
+    {
+      "name": "День открытых дверей «Музичка Бајка» - бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3032",
+      "coords": [
+        {
+          "address": "Muzička Bajka, Dragice Končar 45a, Voždovac, Beograd",
+          "lat": 44.7683427,
+          "lng": 20.4997783
         }
       ]
     },
     {
       "name": "Посмотреть события на карте",
       "day": "sunday",
-      "url": "https://t.me/mkis_chat_bot/map?startapp=20261121",
+      "url": "https://t.me/mkis_chat_bot/map?startapp=20261128",
       "coords": []
     }
   ]
