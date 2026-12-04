@@ -1,145 +1,379 @@
 {
   "dates": {
-    "saturday": "28 ноября",
-    "sunday": "29 ноября"
+    "saturday": "5 декабря",
+    "sunday": "6 декабря"
   },
   "events": [
     {
-      "name": "Детективный день в «Тинкер Лабс",
+      "name": "Фестиваль биологии BioWave в аквариуме",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2968",
+      "url": "https://t.me/mamakudaidem/3039",
       "coords": [
         {
-          "address": "Tinker Labs, Nikolaja Gogolja 38D, Beograd",
-          "lat": 44.7765644,
-          "lng": 20.412566
+          "address": "Javni akvarijum i tropikarijum, Beograd",
+          "lat": 44.784244,
+          "lng": 20.4503788
         }
       ]
     },
     {
-      "name": "Пробный урок шахмат в Bright Kids - бесплатно",
+      "name": "Театр «Пинокио",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2979",
+      "url": "https://t.me/mamakudaidem/3177",
       "coords": [
         {
-          "address": "Bulevar Mihaila Pupina 135, Novi Beograd",
-          "lat": 44.819888,
-          "lng": 20.4205179
+          "address": "Pozorište lutaka Pinokio, Bulevar maršala Tolbuhina 1, Novi Beograd",
+          "lat": 44.8301274,
+          "lng": 20.411863
         }
       ]
     },
     {
-      "name": "Мультлаборатория в Hobbit House",
+      "name": "Спектакли в театре «Змай» - бесплатно",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2984",
+      "url": "https://t.me/mamakudaidem/3070",
       "coords": [
         {
-          "address": "Hobbit House, Beograd",
-          "lat": 44.8138,
-          "lng": 20.4764
+          "address": "Pozorište Zmaj, Svetozara Markovića 79, Beograd",
+          "lat": 44.8016262,
+          "lng": 20.4624167
         }
       ]
     },
     {
-      "name": "Маленькие дизайнеры в «Авив Парке",
+      "name": "Книжный субботник «Белая ворона» (4–8 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3005",
+      "url": "https://t.me/mamakudaidem/3072",
       "coords": [
         {
-          "address": "Aviv Park Zvezdara, Beograd",
-          "lat": 44.7860942,
-          "lng": 20.5144943
+          "address": "Knjižara Bela vrana, Beograd",
+          "lat": 44.8124662,
+          "lng": 20.455659
         }
       ]
     },
     {
-      "name": "Истории Астрид Линдгрен в «Лав и Жабац",
+      "name": "Послание от Гринча в Be Smart (4–9 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/2952",
+      "url": "https://t.me/mamakudaidem/3086",
+      "coords": []
+    },
+    {
+      "name": "Мастерская «Я замечаю» (6–12 лет) - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3136",
+      "coords": []
+    },
+    {
+      "name": "Baby Days в Ada Mall - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3137",
       "coords": [
         {
-          "address": "Lav i žabac, Beograd",
-          "lat": 44.8211976,
-          "lng": 20.4557408
+          "address": "Ada Mall, Radnička 9, Beograd",
+          "lat": 44.7871197,
+          "lng": 20.4182923
         }
       ]
     },
     {
-      "name": "День открытых дверей «Музичка Бајка» - бесплатно",
+      "name": "Детское антикафе в «Домике у Маши",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3032",
+      "url": "https://t.me/mamakudaidem/3155",
       "coords": [
         {
-          "address": "Muzička Bajka, Dragice Končar 45a, Voždovac, Beograd",
-          "lat": 44.7683427,
-          "lng": 20.4997783
+          "address": "Domik u Mashi, Beograd",
+          "lat": 44.795589,
+          "lng": 20.502205
         }
       ]
     },
     {
-      "name": "Фотобранч «Мама в кадре» в «Энтер",
+      "name": "Концерт «Телевизионное музыкальное волшебство",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3073",
+      "coords": [
+        {
+          "address": "Zadužbina Ilije M. Kolarca, Beograd",
+          "lat": 44.8190937,
+          "lng": 20.4562609
+        }
+      ]
+    },
+    {
+      "name": "Экспедиция на Марс» в обсерватории (6–12 лет",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3149",
+      "coords": [
+        {
+          "address": "Narodna opservatorija, Despotova kula, Gornji grad, Kalemegdan, Beograd",
+          "lat": 44.8253,
+          "lng": 20.4507
+        }
+      ]
+    },
+    {
+      "name": "Маленький принц и звёздная ночь» в Happy House",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3143",
+      "coords": []
+    },
+    {
+      "name": "Футбол на «Маракане» - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3135",
+      "coords": [
+        {
+          "address": "Stadion Rajko Mitić, Ljutice Bogdana 1a, Beograd",
+          "lat": 44.7849945,
+          "lng": 20.465291
+        }
+      ]
+    },
+    {
+      "name": "Ночёвка «Ледниковый период» в Hobbit House (10–14 лет",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3125",
+      "coords": [
+        {
+          "address": "The Hobbit House, Draže Pavlovića 21, Beograd",
+          "lat": 44.8138266,
+          "lng": 20.4765299
+        }
+      ]
+    },
+    {
+      "name": "Новогодние выходные в Stadion SC - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3172",
+      "coords": []
+    },
+    {
+      "name": "Планетарий в Палате науки",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3071",
+      "coords": []
+    },
+    {
+      "name": "Зимняя сказка» в Савском парке - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3085",
+      "coords": [
+        {
+          "address": "Savski park, Beograd na vodi",
+          "lat": 44.8049882,
+          "lng": 20.4515213
+        }
+      ]
+    },
+    {
+      "name": "Земунская сказка» - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3076",
+      "coords": [
+        {
+          "address": "Veliki trg, Zemun",
+          "lat": 44.8458554,
+          "lng": 20.4134871
+        }
+      ]
+    },
+    {
+      "name": "Природоведческий центр в Свилайнце - детям бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3123",
+      "coords": [
+        {
+          "address": "Prirodnjački centar Srbije, Svilajnac",
+          "lat": 44.2318,
+          "lng": 21.1923
+        }
+      ]
+    },
+    {
+      "name": "Фестиваль биологии BioWave в аквариуме",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2832",
+      "url": "https://t.me/mamakudaidem/3039",
       "coords": [
         {
-          "address": "Porodični prostor Enter, Resavska 34, Beograd",
-          "lat": 44.8071566,
-          "lng": 20.4647014
+          "address": "Javni akvarijum i tropikarijum, Beograd",
+          "lat": 44.784244,
+          "lng": 20.4503788
         }
       ]
     },
     {
-      "name": "Спектакль «Сказка о принце и звёздной принцессе» - бесплатный",
+      "name": "Театр «Пинокио",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2989",
+      "url": "https://t.me/mamakudaidem/3177",
+      "coords": [
+        {
+          "address": "Pozorište lutaka Pinokio, Bulevar maršala Tolbuhina 1, Novi Beograd",
+          "lat": 44.8301274,
+          "lng": 20.411863
+        }
+      ]
+    },
+    {
+      "name": "Спектакли в театре «Змай» - бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3070",
+      "coords": [
+        {
+          "address": "Pozorište Zmaj, Svetozara Markovića 79, Beograd",
+          "lat": 44.8016262,
+          "lng": 20.4624167
+        }
+      ]
+    },
+    {
+      "name": "Мастер-класс «Рождественские венки» в Be Smart",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3031",
+      "coords": [
+        {
+          "address": "Be Smart, Beograd",
+          "lat": 44.79437,
+          "lng": 20.4766
+        }
+      ]
+    },
+    {
+      "name": "Спектакль «Красная Шапочка» - бесплатный",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3103",
       "coords": [
         {
           "address": "Centar za kulturu Vlada Divljan, Mitropolita Petra 8, Beograd",
-          "lat": 44.8166136,
-          "lng": 20.4855028
+          "lat": 44.8166243,
+          "lng": 20.4860226
         }
       ]
     },
     {
-      "name": "МК «Рыцари и викинги» в Hobbit House (10",
+      "name": "Концерт в Национальном музее - бесплатно",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2984",
+      "url": "https://t.me/mamakudaidem/3165",
       "coords": [
         {
-          "address": "Hobbit House, Beograd",
-          "lat": 44.8138,
-          "lng": 20.4764
+          "address": "Narodni muzej Srbije, Trg Republike 1a, Beograd",
+          "lat": 44.8167895,
+          "lng": 20.4596454
         }
       ]
     },
     {
-      "name": "DIY в Hobbit House",
+      "name": "Кулинарный МК «Реми на кухне» (5–12 лет",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/2984",
+      "url": "https://t.me/mamakudaidem/3127",
       "coords": [
         {
-          "address": "Hobbit House, Beograd",
-          "lat": 44.8138,
-          "lng": 20.4764
+          "address": "Braće Krsmanović 5, Beograd",
+          "lat": 44.8142325,
+          "lng": 20.4506778
         }
       ]
     },
     {
-      "name": "День открытых дверей «Музичка Бајка» - бесплатно",
+      "name": "Маскарад «Золушка» в mts Dvorana",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3032",
+      "url": "https://t.me/mamakudaidem/3147",
       "coords": [
         {
-          "address": "Muzička Bajka, Dragice Končar 45a, Voždovac, Beograd",
-          "lat": 44.7683427,
-          "lng": 20.4997783
+          "address": "mts Dvorana, Beograd",
+          "lat": 44.8132202,
+          "lng": 20.4626291
+        }
+      ]
+    },
+    {
+      "name": "Новогодний концерт для всей семьи (0",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/2991",
+      "coords": [
+        {
+          "address": "Resavska 34, Beograd",
+          "lat": 44.8071294,
+          "lng": 20.4647294
+        }
+      ]
+    },
+    {
+      "name": "Тренинг «Продвинутый пешеход» (7–11 лет",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3166",
+      "coords": [
+        {
+          "address": "Sreda Obitanja, Beograd",
+          "lat": 44.8161,
+          "lng": 20.4671
+        }
+      ]
+    },
+    {
+      "name": "Сербский разговорный клуб (5–10 лет",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3181",
+      "coords": [
+        {
+          "address": "Cara Uroša 12, Beograd",
+          "lat": 44.8212097,
+          "lng": 20.4558397
+        }
+      ]
+    },
+    {
+      "name": "Новогодние выходные в Stadion SC - бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3172",
+      "coords": []
+    },
+    {
+      "name": "Планетарий в Палате науки",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3071",
+      "coords": []
+    },
+    {
+      "name": "Зимняя сказка» в Савском парке - бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3085",
+      "coords": [
+        {
+          "address": "Savski park, Beograd na vodi",
+          "lat": 44.8049882,
+          "lng": 20.4515213
+        }
+      ]
+    },
+    {
+      "name": "Земунская сказка» - бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3076",
+      "coords": [
+        {
+          "address": "Veliki trg, Zemun",
+          "lat": 44.8458554,
+          "lng": 20.4134871
+        }
+      ]
+    },
+    {
+      "name": "Природоведческий центр в Свилайнце - детям бесплатно",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3123",
+      "coords": [
+        {
+          "address": "Prirodnjački centar Srbije, Svilajnac",
+          "lat": 44.2318,
+          "lng": 21.1923
         }
       ]
     },
     {
       "name": "Посмотреть события на карте",
       "day": "sunday",
-      "url": "https://t.me/mkis_chat_bot/map?startapp=20261128",
+      "url": "https://t.me/mkis_chat_bot/map?startapp=20261205",
       "coords": []
     }
   ]
