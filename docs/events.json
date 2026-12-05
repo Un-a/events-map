@@ -71,8 +71,8 @@
       "coords": [
         {
           "address": "Ada Mall, Radnička 9, Beograd",
-          "lat": 44.7871197,
-          "lng": 20.4182923
+          "lat": 44.787154,
+          "lng": 20.4185995
         }
       ]
     },
@@ -374,7 +374,18 @@
       "name": "Посмотреть события на карте",
       "day": "sunday",
       "url": "https://t.me/mkis_chat_bot/map?startapp=20261205",
-      "coords": []
+      "coords": [
+        {
+          "address": "Jovana Subotića 7, Zemun",
+          "lat": 44.8419498,
+          "lng": 20.4154319
+        },
+        {
+          "address": "Resavska 34, Vračar",
+          "lat": 44.8071294,
+          "lng": 20.4647294
+        }
+      ]
     }
   ]
 }
