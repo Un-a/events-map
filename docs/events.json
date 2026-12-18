@@ -1,102 +1,155 @@
 {
   "dates": {
-    "saturday": "12 декабря",
-    "sunday": "13 декабря"
+    "saturday": "19 декабря",
+    "sunday": "20 декабря"
   },
   "events": [
     {
-      "name": "Театр «Пинокио",
+      "name": "Театр «Змай» - бесплатно",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3177",
+      "url": "https://t.me/mamakudaidem/3070",
       "coords": [
         {
-          "address": "Pozorište lutaka Pinokio, Bulevar maršala Tolbuhina 1, Novi Beograd",
-          "lat": 44.8301274,
-          "lng": 20.411863
+          "address": "Pozorište Zmaj, Svetozara Markovića 79, Beograd",
+          "lat": 44.8016262,
+          "lng": 20.4624167
         }
       ]
     },
     {
-      "name": "Щелкунчик» в театре теней (5",
+      "name": "Праздник в Савском парке - бесплатно",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3049",
+      "url": "https://t.me/mamakudaidem/3402",
       "coords": [
         {
-          "address": "Kneza Danila 61, Beograd",
-          "lat": 44.8077184,
-          "lng": 20.4805128
+          "address": "Savski park, Beograd",
+          "lat": 44.8049882,
+          "lng": 20.4515213
         }
       ]
     },
     {
-      "name": "K-POP Hunters в театре «Вук",
+      "name": "Новогодняя программа в Stadion SC - бесплатно",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3200",
+      "url": "https://t.me/mamakudaidem/3409",
+      "coords": [
+        {
+          "address": "Stadion Shopping Center, Zaplanjska 32, Beograd",
+          "lat": 44.7757501,
+          "lng": 20.4894288
+        }
+      ]
+    },
+    {
+      "name": "Праздник в AVA Shopping Park - бесплатно",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3392",
       "coords": []
     },
     {
-      "name": "Влюблённый снеговик» в театре «Пуж",
+      "name": "Научная ёлка» в Sreda Kids (4",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3223",
+      "url": "https://t.me/mamakudaidem/3257",
       "coords": [
         {
-          "address": "Pozorište Puž, Beograd",
-          "lat": 44.8004949,
-          "lng": 20.480067
+          "address": "SredaKids, Kosovska 32, Stari Grad, Beograd",
+          "lat": 44.8130604,
+          "lng": 20.4648667
         }
       ]
     },
     {
-      "name": "Похищенный день декабря» в Roller Land",
+      "name": "Мастерская эльфов в «Домике у Маши» (4–10 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3256",
-      "coords": [
-        {
-          "address": "Roller Land, Milana Rakića 114, Zvezdara, Beograd",
-          "lat": 44.7918752,
-          "lng": 20.5181942
-        }
-      ]
-    },
-    {
-      "name": "Ёлочная игрушка из бусин в We Play (5",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3128",
+      "url": "https://t.me/mamakudaidem/3357",
       "coords": []
     },
     {
-      "name": "МК «Ангелочки» в Be Smart (6",
+      "name": "Мастерская эльфов в BeSmart (4–9 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3250",
+      "url": "https://t.me/mamakudaidem/3359",
+      "coords": []
+    },
+    {
+      "name": "Спектакль «Снежный сон» в BeSmart (3",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3239",
+      "coords": []
+    },
+    {
+      "name": "Спектакль «Финдус и Рождество» (4–8 лет",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3091",
       "coords": [
         {
-          "address": "Be Smart, Beograd",
-          "lat": 44.79437,
-          "lng": 20.4766
+          "address": "KC Grad, Beograd",
+          "lat": 44.8143169,
+          "lng": 20.4504154
         }
       ]
     },
     {
-      "name": "Ёлка для моей комнаты» в КЦ «Чукарица» (6–10 лет) - бесплатно",
+      "name": "Мюзикл Back to Life (5–13 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3283",
+      "url": "https://t.me/mamakudaidem/3158",
       "coords": [
         {
-          "address": "Kulturni centar Čukarica, Turgenjevljeva 5, Beograd",
-          "lat": 44.7836386,
-          "lng": 20.4172764
+          "address": "Jevrejski kulturni centar, Jevrejska 16, Beograd",
+          "lat": 44.8266198,
+          "lng": 20.4573538
         }
       ]
     },
     {
-      "name": "Театр теней «Щелкунчик» в «Лав и Жабац",
+      "name": "Зимние сказки на песке в Future (4",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3267",
+      "url": "https://t.me/mamakudaidem/3406",
+      "coords": []
+    },
+    {
+      "name": "Праздник в долине Муми-троллей (5",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3324",
       "coords": [
         {
-          "address": "Knjižara Lav i Žabac, Cara Uroša 12, Beograd",
+          "address": "Cara Uroša 12, Beograd",
           "lat": 44.8212097,
           "lng": 20.4558397
+        }
+      ]
+    },
+    {
+      "name": "Новогодний мир Саши Чёрного (2–8 лет",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3341",
+      "coords": []
+    },
+    {
+      "name": "Зимняя сказка» в «Энтере» (1–3 года",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3227",
+      "coords": [
+        {
+          "address": "Resavska 34, Vračar, Beograd",
+          "lat": 44.8071294,
+          "lng": 20.4647294
+        },
+        {
+          "address": "Jovana Subotića 7, Zemun, Beograd",
+          "lat": 44.8419498,
+          "lng": 20.4154319
+        }
+      ]
+    },
+    {
+      "name": "Викторина и мультики в Zemunac i Zemunka",
+      "day": "saturday",
+      "url": "https://t.me/mamakudaidem/3355",
+      "coords": [
+        {
+          "address": "Zemunac i Zemunka, Zmaj Jovina 33, Zemun, Beograd",
+          "lat": 44.8465006,
+          "lng": 20.4136545
         }
       ]
     },
@@ -107,150 +160,62 @@
       "coords": []
     },
     {
-      "name": "Вальдорфская мастерская в Silosi - бесплатно",
+      "name": "Книжный субботник «Белая ворона» (4–8 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3226",
+      "url": "https://t.me/mamakudaidem/3367",
       "coords": [
         {
-          "address": "Silosi, Dunavski kej 46, Beograd",
-          "lat": 44.8276914,
-          "lng": 20.4713543
+          "address": "Knjižara Bela vrana, Beograd",
+          "lat": 44.8124662,
+          "lng": 20.455659
         }
       ]
     },
     {
-      "name": "Чешский рождественский базар - бесплатно",
+      "name": "Благотворительный концерт в LudwigLand",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3272",
+      "url": "https://t.me/mamakudaidem/3360",
       "coords": [
         {
-          "address": "Češki dom, Svetozara Markovića 79, Beograd",
-          "lat": 44.8016262,
-          "lng": 20.4624167
+          "address": "LudwigLand Music & Art School, Svetogorska 46, Beograd",
+          "lat": 44.8127022,
+          "lng": 20.46969
         }
       ]
     },
     {
-      "name": "Праздничные мастерские в UŠĆE (4–8 лет",
+      "name": "Кто позовёт Новый год?» (2–6 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3321",
+      "url": "https://t.me/mamakudaidem/2948",
       "coords": [
         {
-          "address": "UŠĆE Shopping Center, Beograd",
-          "lat": 44.8156235,
-          "lng": 20.4370161
+          "address": "Nušićeva 3, Stari grad, Beograd",
+          "lat": 44.8138957,
+          "lng": 20.461388
         }
       ]
     },
     {
-      "name": "Зимние Олимпийские игры в Aviv Park",
+      "name": "Новогодний детектив» (5–8 лет",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3221",
-      "coords": []
-    },
-    {
-      "name": "Новогодние выходные в Stadion SC - бесплатно",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3172",
-      "coords": []
-    },
-    {
-      "name": "Колядки на трёх языках",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3191",
+      "url": "https://t.me/mamakudaidem/3022",
       "coords": [
         {
-          "address": "Stassen Tea showroom, Gandijeva 99d, Beograd",
-          "lat": 44.8048549,
-          "lng": 20.3885699
+          "address": "Svetogorska 46, Stari Grad, Beograd",
+          "lat": 44.8127427,
+          "lng": 20.4697948
         }
       ]
     },
     {
-      "name": "Тренинг «Что делать, если обижают» (7–11 лет",
+      "name": "Вечеринка «Дофаминовый год» (7",
       "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3273",
+      "url": "https://t.me/mamakudaidem/2971",
       "coords": [
         {
-          "address": "Prosto’R HUB, Nehruova 51A, Novi Beograd",
-          "lat": 44.8009088,
-          "lng": 20.3831225
-        }
-      ]
-    },
-    {
-      "name": "Ночь тысячи желаний в Чайна-тауне",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3151",
-      "coords": []
-    },
-    {
-      "name": "Цирк Magic Kondor",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3254",
-      "coords": [
-        {
-          "address": "Rakovica, Beograd",
-          "lat": 44.7466503,
-          "lng": 20.4429542
-        },
-        {
-          "address": "Doljevac",
-          "lat": 43.1980961,
-          "lng": 21.8332818
-        },
-        {
-          "address": "Niš",
-          "lat": 43.3211301,
-          "lng": 21.8959232
-        }
-      ]
-    },
-    {
-      "name": "Ночь в Palata nauke (8–12 лет",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3197",
-      "coords": [
-        {
-          "address": "Palata nauke, Beograd",
-          "lat": 44.8083399,
-          "lng": 20.4637665
-        }
-      ]
-    },
-    {
-      "name": "Мультлаборатория в Hobbit House",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3249",
-      "coords": [
-        {
-          "address": "Hobbit House, Beograd",
-          "lat": 44.8138,
-          "lng": 20.4764
-        }
-      ]
-    },
-    {
-      "name": "Детское антикафе в «Домике у Маши",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3155",
-      "coords": [
-        {
-          "address": "Domik u Mashi, Beograd",
-          "lat": 44.795589,
-          "lng": 20.502205
-        }
-      ]
-    },
-    {
-      "name": "Зимняя сказка» в Савском парке - бесплатно",
-      "day": "saturday",
-      "url": "https://t.me/mamakudaidem/3085",
-      "coords": [
-        {
-          "address": "Savski park, Beograd na vodi",
-          "lat": 44.8049882,
-          "lng": 20.4515213
+          "address": "Nušićeva 3, Beograd",
+          "lat": 44.8138957,
+          "lng": 20.461388
         }
       ]
     },
@@ -285,62 +250,26 @@
       ]
     },
     {
-      "name": "Театр «Пинокио",
+      "name": "Театр «Змай» - бесплатно",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3177",
+      "url": "https://t.me/mamakudaidem/3070",
       "coords": [
         {
-          "address": "Pozorište lutaka Pinokio, Bulevar maršala Tolbuhina 1, Novi Beograd",
-          "lat": 44.8301274,
-          "lng": 20.411863
+          "address": "Pozorište Zmaj, Svetozara Markovića 79, Beograd",
+          "lat": 44.8016262,
+          "lng": 20.4624167
         }
       ]
     },
     {
-      "name": "Спектакль «Стич» в театре «Вук",
+      "name": "Праздник в Савском парке - бесплатно",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3195",
+      "url": "https://t.me/mamakudaidem/3403",
       "coords": [
         {
-          "address": "Teatar Vuk, Beograd",
-          "lat": 44.8037432,
-          "lng": 20.4812779
-        }
-      ]
-    },
-    {
-      "name": "Красавица и чудовище» от «Бошко Буха",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3296",
-      "coords": [
-        {
-          "address": "Pozorište VUK, Bulevar kralja Aleksandra 77a, Beograd",
-          "lat": 44.8037432,
-          "lng": 20.4812779
-        }
-      ]
-    },
-    {
-      "name": "Спектакль по Астрид Линдгрен в Ludwig Land",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3282",
-      "coords": [
-        {
-          "address": "Ludwig Land, Svetogorska 46, Beograd",
-          "lat": 44.8127427,
-          "lng": 20.4697948
-        }
-      ]
-    },
-    {
-      "name": "Беби биоскоп в Кинотеке (0–2 года",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3300",
-      "coords": [
-        {
-          "address": "Jugoslovenska kinoteka, Uzun Mirkova 1, Beograd",
-          "lat": 44.8195939,
-          "lng": 20.4558902
+          "address": "Savski park, Beograd",
+          "lat": 44.8049882,
+          "lng": 20.4515213
         }
       ]
     },
@@ -357,124 +286,139 @@
       ]
     },
     {
-      "name": "Ярмарка игрушек на Сайме",
+      "name": "Новогодняя программа в Stadion SC - бесплатно",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3087",
+      "url": "https://t.me/mamakudaidem/3409",
       "coords": [
         {
-          "address": "Beogradski sajam, hala 1, Beograd",
-          "lat": 44.7956814,
-          "lng": 20.434042
+          "address": "Stadion Shopping Center, Zaplanjska 32, Beograd",
+          "lat": 44.7757501,
+          "lng": 20.4894288
         }
       ]
     },
     {
-      "name": "Выставка экзотических животных EGZOTIKA",
+      "name": "Праздник в AVA Shopping Park - бесплатно",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3097",
-      "coords": [
-        {
-          "address": "Centar za kulturu Vlada Divljan, Mitropolita Petra 8, Beograd",
-          "lat": 44.8166243,
-          "lng": 20.4860226
-        }
-      ]
-    },
-    {
-      "name": "МК ватной ёлочной игрушки",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3121",
-      "coords": [
-        {
-          "address": "UNIT College, Luke Vukalovića 6, Beograd",
-          "lat": 44.8028432,
-          "lng": 20.4832069
-        }
-      ]
-    },
-    {
-      "name": "Пряничная мастерская в «Лав и Жабац",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3267",
-      "coords": [
-        {
-          "address": "Knjižara Lav i Žabac, Cara Uroša 12, Beograd",
-          "lat": 44.8212097,
-          "lng": 20.4558397
-        }
-      ]
-    },
-    {
-      "name": "Вальдорфская мастерская в Silosi - бесплатно",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3226",
-      "coords": [
-        {
-          "address": "Silosi, Dunavski kej 46, Beograd",
-          "lat": 44.8276914,
-          "lng": 20.4713543
-        }
-      ]
-    },
-    {
-      "name": "Чешский рождественский базар - бесплатно",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3272",
-      "coords": [
-        {
-          "address": "Češki dom, Svetozara Markovića 79, Beograd",
-          "lat": 44.8016262,
-          "lng": 20.4624167
-        }
-      ]
-    },
-    {
-      "name": "Праздничные мастерские в UŠĆE (4–8 лет",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3321",
-      "coords": [
-        {
-          "address": "UŠĆE Shopping Center, Beograd",
-          "lat": 44.8156235,
-          "lng": 20.4370161
-        }
-      ]
-    },
-    {
-      "name": "Новогодние выходные в Stadion SC - бесплатно",
-      "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3172",
+      "url": "https://t.me/mamakudaidem/3392",
       "coords": []
     },
     {
-      "name": "Утренний концерт в Коларце - бесплатно",
+      "name": "Театр «Пинокио",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3225",
+      "url": "https://t.me/mamakudaidem/3177",
       "coords": [
         {
-          "address": "Galerija SANU, Knez Mihailova 35, Beograd",
-          "lat": 44.8179478,
-          "lng": 20.4564088
+          "address": "Pozorište lutaka Pinokio, Bulevar maršala Tolbuhina 1, Novi Beograd",
+          "lat": 44.8301274,
+          "lng": 20.411863
+        }
+      ]
+    },
+    {
+      "name": "Новогодняя музыкальная карусель» от «Бошко Буха",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3296",
+      "coords": [
+        {
+          "address": "Pozorište Vuk, Bulevar kralja Aleksandra 77a, Beograd",
+          "lat": 44.8037432,
+          "lng": 20.4812779
+        }
+      ]
+    },
+    {
+      "name": "Экспедиция с Дедом Морозом в клубе Common",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3380",
+      "coords": [
+        {
+          "address": "Klub Common, Dimitrija Tucovića 41, Beograd",
+          "lat": 44.8051442,
+          "lng": 20.4852895
+        }
+      ]
+    },
+    {
+      "name": "Праздник в Roller Land (5–11 лет",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3419",
+      "coords": [
+        {
+          "address": "Roller Land, Milana Rakića 114, Beograd",
+          "lat": 44.7918752,
+          "lng": 20.5181942
+        }
+      ]
+    },
+    {
+      "name": "Ёлка RO.BO",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3175",
+      "coords": []
+    },
+    {
+      "name": "Новый год для подростков в «Домике у Маши» (10–15 лет",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3156",
+      "coords": [
+        {
+          "address": "Domik u Mashi, Beograd",
+          "lat": 44.795589,
+          "lng": 20.502205
+        }
+      ]
+    },
+    {
+      "name": "Зимняя сказка» в «Энтере» (1–3 года",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3227",
+      "coords": [
+        {
+          "address": "Resavska 34, Vračar, Beograd",
+          "lat": 44.8071294,
+          "lng": 20.4647294
         },
         {
-          "address": "Ruski dom, Kraljice Natalije 33, Beograd",
-          "lat": 44.8095775,
-          "lng": 20.4608807
-        },
+          "address": "Jovana Subotića 7, Zemun, Beograd",
+          "lat": 44.8419498,
+          "lng": 20.4154319
+        }
+      ]
+    },
+    {
+      "name": "Новогодний фотобранч в «Энтер Земун",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3368",
+      "coords": [
         {
-          "address": "Galerija Artget, Trg republike 5, Beograd",
-          "lat": 44.8156607,
-          "lng": 20.4599148
-        },
+          "address": "Enter Zemun, Jovana Subotića 7, Zemun",
+          "lat": 44.8419498,
+          "lng": 20.4154319
+        }
+      ]
+    },
+    {
+      "name": "Праздник с пиратом Булем в «Золотом яблоке",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3384",
+      "coords": []
+    },
+    {
+      "name": "МК «Рождественские венки» в BeSmart (6",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3405",
+      "coords": []
+    },
+    {
+      "name": "Письмо Деду Морозу в Zemunac i Zemunka (3–10 лет",
+      "day": "sunday",
+      "url": "https://t.me/mamakudaidem/3355",
+      "coords": [
         {
-          "address": "Italijanski institut za kulturu, Kneza Miloša 56, Beograd",
-          "lat": 44.8032339,
-          "lng": 20.4566928
-        },
-        {
-          "address": "Kolarac, Studentski trg 5, Beograd",
-          "lat": 44.8193647,
-          "lng": 20.456511
+          "address": "Zemunac i Zemunka, Zmaj Jovina 33, Zemun, Beograd",
+          "lat": 44.8465006,
+          "lng": 20.4136545
         }
       ]
     },
@@ -491,14 +435,14 @@
       ]
     },
     {
-      "name": "Зимняя сказка» в Савском парке - бесплатно",
+      "name": "Щелкунчик» в Sava Centar",
       "day": "sunday",
-      "url": "https://t.me/mamakudaidem/3085",
+      "url": "https://t.me/mamakudaidem/2990",
       "coords": [
         {
-          "address": "Savski park, Beograd na vodi",
-          "lat": 44.8049882,
-          "lng": 20.4515213
+          "address": "Sava Centar, Milentija Popovića 9, Beograd",
+          "lat": 44.8093541,
+          "lng": 20.4321281
         }
       ]
     },
@@ -529,18 +473,6 @@
           "address": "Prirodnjački centar Srbije, Svilajnac",
           "lat": 44.2318,
           "lng": 21.1923
-        }
-      ]
-    },
-    {
-      "name": "Посмотреть события на карте",
-      "day": "sunday",
-      "url": "https://t.me/mkis_chat_bot/map?startapp=20261212",
-      "coords": [
-        {
-          "address": "Roller Land, Milana Rakića 114, Zvezdara, Beograd",
-          "lat": 44.7918752,
-          "lng": 20.5181942
         }
       ]
     }
